@@ -1,3 +1,3 @@
 Welcome to the INFO201_AB06_Project wiki!
 
-**LINK TO PROPOSAL**
+[Proposal](https://github.com/ColinKwiecinski/INFO201_AB06_Project/wiki/Proposal)
