@@ -1,6 +1,6 @@
 # Project title
 ### Code name
-#### Team members
+#### Colin Kwiecinski, Khoi Khong, Shivaum Kumar  
 
 Info-201: Technical Foundations of Informatics  
 The Information School  
