@@ -32,7 +32,7 @@ Gapminder World Data Set contains all information about the government spending 
 Gapminder World Data Set contains all information about the health spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. https://www.gapminder.org/data/
 
 ### 4.0 Information Visualizations
-![Graph](life-expectancy-vs-health-expenditure.png)
+![Graph](/images/life-expectancy-vs-health-expenditure.png)
 _Figure 1_ This graph shows the comparison of countries with high population sizes and life expectancy and how the health spending can affect life expectancy for that country. The United States as shown is an outlier in comparison to the rest of the world.
 
 ### 5.0 Team Coordination
