@@ -1,6 +1,6 @@
-# Project title
-### Code name
-#### Colin Kwiecinski, Khoi Khong, Shivaum Kumar  
+# Correlation between Health Spending and Life Expectancy
+### Project Life
+#### Khoi Khong, Colin Kwiecinksi, Shivaum Kumar
 
 Info-201: Technical Foundations of Informatics  
 The Information School  
@@ -24,8 +24,22 @@ solve is to find out if the amount an individual has to spend is related to thei
 ### 2.0 Research Questions
 
 ### 3.0 Possible Data Sets
+Gapminder World Data Set contains all information about life expectancy from the last 200 years for people in every country around the world. 
+There is an observation for every country in the world and an attribute for each year since 1800. https://www.gapminder.org/data/
+
+Gapminder World Data Set contains all information about the government spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. https://www.gapminder.org/data/
+
+Gapminder World Data Set contains all information about the health spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. https://www.gapminder.org/data/
 
 ### 4.0 Information Visualizations
+![Graph](life-expectancy-vs-health-expenditure.png)
+_Figure 1_ This graph shows the comparison of countries with high population sizes and life expectancy and how the health spending can affect life expectancy for that country. The United States as shown is an outlier in comparison to the rest of the world.
 
 ### 5.0 Team Coordination
 
+### 6.0 Questions for Teaching Team
+
+
+### 7.0 References
+[1] Data. (n.d.). Retrieved from https://www.gapminder.org/data/.
+[2] Life expectancy vs. health expenditure. (n.d.). Retrieved from https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure.
