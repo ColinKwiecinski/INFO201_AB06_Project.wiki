@@ -37,17 +37,7 @@ Gapminder World Data Set contains all information about the health spending per 
 _Figure 1_ This graph shows the comparison of countries with high population sizes and life expectancy and how the health spending can affect life expectancy for that country. The United States as shown is an outlier in comparison to the rest of the world.
 
 ### 5.0 Team Coordination
-<<<<<<< HEAD
 a) For our team's weekly meeting time, Friday 11 AM to 1:30 AM is a period in which we all can meet up. In addition, we also have many one hour periods that we can meet up throughout the week that we're planning to utilize, for example on Monday right after our lecture and prior to our lab section.
 b) Khoi: My personal goal is to gain more exposure and experience working with R and being able to process and analyze large dataset effectively while learning new insights about healthcare spending. My roles for this project are to contribute with working with the dataset and providing analysis about the information and editing our works as we proceed in the project.
 c) As a group, we committed to be active as much as possible when it comes to our communication. That means responding to our members messages, comments and questions as fast as possible and notify other group members regarding any future conflicts such as going out of town. We're committed to meet at least once a week in order to have every group members on the same page to ensure the progress of the project to meet the deadlines.
 d) We're committed to be as constructive, clear and precise with our feedbacks about our members' works and being responsible to help the group to meet our expectations for our work. To address the communication problem, we will need to stay active within our chat and trying to reach out to one another in-person if necessary.
-=======
-
-### 6.0 Questions for Teaching Team
-
-
-### 7.0 References
-[1] Data. (n.d.). Retrieved from https://www.gapminder.org/data/.
-[2] Life expectancy vs. health expenditure. (n.d.). Retrieved from https://ourworldindata.org/grapher/life-expectancy-vs-health-expenditure.
->>>>>>> 8614d072ca80a348374056c072c77ddb013dd547
