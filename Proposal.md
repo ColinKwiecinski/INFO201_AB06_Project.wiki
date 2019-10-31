@@ -27,11 +27,11 @@ What are some patterns and relationships regarding life expectancy of different 
 
 ### 3.0 Possible Data Sets
 Gapminder World Data Set contains all information about life expectancy from the last 200 years for people in every country around the world.
-There is an observation for every country in the world and an attribute for each year since 1800. https://www.gapminder.org/data/
+There is an observation for every country in the world and an attribute for each year since 1800. Contains 188 observations and over 40,000 data points. https://www.gapminder.org/data/
 
-Gapminder World Data Set contains all information about the government spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. https://www.gapminder.org/data/
+Gapminder World Data Set contains all information about the government spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. Contains 188 observations and about 3500 total data points. https://www.gapminder.org/data/
 
-Gapminder World Data Set contains all information about the health spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. https://www.gapminder.org/data/
+Gapminder World Data Set contains all information about the health spending per person for people in every country around the world. There is an observation for every country in the world and an attribute for each year from 1995 - 2010. Contains 188 observations and about 3500 total data points. https://www.gapminder.org/data/
 
 ### 4.0 Information Visualizations
 ![Graph](images/life-expectancy-vs-health-expenditure.png)
