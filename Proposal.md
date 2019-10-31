@@ -35,14 +35,14 @@ Gapminder World Data Set contains all information about the health spending per 
 
 ### 4.0 Information Visualizations
 ![Graph](images/life-expectancy-vs-health-expenditure.png)
-_Figure 1_ This graph shows the comparison of countries with high population sizes and life expectancy and how the health spending can affect life expectancy for that country. The United States as shown is an outlier in comparison to the rest of the world.
+_Figure 1_ This graph shows the comparison of countries with high population sizes and life expectancy and how the health spending can affect life expectancy for that country. The United States as shown is an outlier in comparison to the rest of the world. [2]
 
 ![Health expenditure per capita bar chart](images/OECD_health.svg)
 _Figure 2_ This bar chart displays the relative spending of private and public
 parties for healthcare, displayed in Purchasing Power Parity U.S. dollars. The
 visualization helps to demonstrate that the US is significantly above average
 spending, and that the private citizen in the US pays far more for healthcare
-than a citizen of any other country would.
+than a citizen of any other country would. [1]
 
 ### 5.0 Team Coordination
 a) For our team's weekly meeting time, Friday 11 AM to 1:30 AM is a period in which we all can meet up. In addition, we also have many one hour periods that we can meet up throughout the week that we're planning to utilize, for example on Monday right after our lecture and prior to our lab section.  
@@ -53,4 +53,13 @@ Colin: My goal for this project is to apply this skills we've been learning in R
 
 c) As a group, we committed to be active as much as possible when it comes to our communication. That means responding to our members messages, comments and questions as fast as possible and notify other group members regarding any future conflicts such as going out of town. We're committed to meet at least once a week in order to have every group members on the same page to ensure the progress of the project to meet the deadlines.  
 
-d) We're committed to be as constructive, clear and precise with our feedbacks about our members' works and being responsible to help the group to meet our expectations for our work. To address the communication problem, we will need to stay active within our chat and trying to reach out to one another in-person if necessary.
+d) We're committed to be as constructive, clear and precise with our feedbacks about our members' works and being responsible to help the group to meet our expectations for our work. To address the communication problem, we will need to stay active within our chat and trying to reach out to one another in-person if necessary.  
+
+### 6.0 Questions for Teaching Team
+* No questions at this time.  
+
+### 7.0 References
+[1] By Yuasan - Own work, CC0,
+https://commons.wikimedia.org/w/index.php?curid=32030396  
+[2] World Bank, Health Expenditure and Financing - OECDstat 2017  
+
