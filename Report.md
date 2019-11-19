@@ -1,1 +1,42 @@
-Technical Report
+## Technical Report
+
+### 1.0 Introduction  
+
+
+### 2.0 Research Questions  
+
+
+### 3.0 The Data Sets  
+
+
+### 4.0 Information Visualizations  
+With each visualization we wanted to make the emphasis on examining how life
+expectancy is dependent on certain variables. This is why life expectancy is
+always plotted on the Y axis. We want to show that life expectancy is affected
+by multiple factors, and can be increased with more health funding. 
+We also used ggplot2's smooth curve function to 
+make the distinction more clear to the viewer, especially since we have 2
+continuous variables. 
+
+### 5.0 Technical description of Shiny application
+
+
+### 6.0 Conclusion
+
+
+### Appendix 1: Data Dictionary
+
+| Variable Name | Description | Data Type | Measurement Type 
+| ------------- | ----------- | --------- | ----------------
+| Avg life expectancy | An average of the life expectancy in each country between 1995 - 2010 | Derived | Continuous 
+| Private Share | The mean amount in USD paid by private parties for healthcare between 1995-2010, grouped by country | Derived | Continuous |
+| Government Share | The mean amount in USD paid by the government for healthcare from 1995-2010, grouped by country | Derived | Continuous | 
+| Individual Spending | The mean amount in USD paid by individuals for healthcare from 1995-2010, grouped by country | Derived | Continuous |
+| Gov Spending Ratio | The mean ratio of government healthcare spending to total spending from 1995-2010, grouped by country | Derived | Continuous 
+| Gov Share | The 
+
+
+### Appendix 2: Reflections
+
+
+### Appendix 3: Envisioning Cards
