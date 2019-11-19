@@ -1,5 +1,14 @@
 ## Technical Report
 
+### Project Life  
+#### Khoi Khong, Colin Kwiecinski, Shivaum Kumar  
+
+INFO-201: Technical Foundations of Informatics  
+The Information School  
+University of Washington  
+Autumn 2019  
+
+
 ### 1.0 Introduction  
 
 
@@ -7,6 +16,8 @@
 
 
 ### 3.0 The Data Sets  
+
+
 
 
 ### 4.0 Information Visualizations  
@@ -33,7 +44,9 @@ continuous variables.
 | Government Share | The mean amount in USD paid by the government for healthcare from 1995-2010, grouped by country | Derived | Continuous | 
 | Individual Spending | The mean amount in USD paid by individuals for healthcare from 1995-2010, grouped by country | Derived | Continuous |
 | Gov Spending Ratio | The mean ratio of government healthcare spending to total spending from 1995-2010, grouped by country | Derived | Continuous 
-| Gov Share | The 
+| Gov Share | The mean percent of healthcare costs covered by the government from 1995-2010, grouped by country | Derived | Continuous
+| Private Share | The mean percent of healthcare costs covered by private parties from 1995-2010, grouped by country | Derived | Continuous
+
 
 
 ### Appendix 2: Reflections
