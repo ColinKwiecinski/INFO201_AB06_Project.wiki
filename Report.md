@@ -13,14 +13,36 @@ University of Washington
 Autumn 2019  
 
 ### 1.0 Introduction  
+* The problem situation is investigating how individual and government spending relates to life expectancy.
+Some of the direct stakeholders in this situation are the general population, healthcare companies, and government
+agencies that determine funding for healthcare. The background for this is the frequent policy discussions in US government on universal healthcare. Some of the ethics and tensions involved are that some groups would not want to pay increased taxes to fund universal healthcare, while other groups struggle to afford healthcare and believe it is a human right to have access to such resources. Some indirect stakeholders could be pharmaceutical companies or insurance companies that would lobby against
+universal healthcare, and also the people affected by overpriced healthcare. Different countries around the world might see the
+data and adjust new laws in their country to help their life expectancy go in the direction they want. The non-targeted use of
+this data can be beneficial to countries around the world.
 
+
+* The problem is that in the United States, a large portion of the population has to pay for access to healthcare,
+whereas many other developed nations provide government-funded universal healthcare. The problem we are trying to
+solve is to find out if the amount an individual has to spend is related to their general health and life expectancy, and additionally if the amount the government spends on the individual's healthcare affects their life expectancy.
+
+* This problem matters because it is a highly debated topic in current U.S. politics, and could affect the health and wellness of millions of Americans depending on the policy decisions made. If there is actually a correlation between the amount a person has to spend on their own healthcare and their life expectancy, then this information can be used to help convince those in power to support universal healthcare.
+
+* We will address the problem by comparing data on different sources of funding for individual healthcare across the world, and then compare the levels of spending to the life expectancy in those countries. That way we will be able to see if an individual has to spend more proportionally for their healthcare, does it actually affect their life expectancy. The results of our investigation can then be used to inform the public to help justify or nullify the demand for universal healthcare.
 
 ### 2.0 Research Questions  
 Does government spending on healthcare per person in a country has a direct correlation with the life expectancy of that same country?
 What are some patterns and relationships regarding life expectancy of different countries with the spending of those countries?  
 
 ### 3.0 The Data Sets  
-All of our data came from the data sets at https://www.gapminder.org/data/. Gapminder is a Swedish company that created this data set to fight the misconceptions about global development. They are known as a "fact tank" rather than a "think tank" as they have all facts from countries around the world for the past several centuries. An observation in this data set would be considered as a country, and with the data we're looking at it would be the life expectancy and government spending in each of these countries. (mention envisioning cards)
+All of our data came from the data sets at https://www.gapminder.org/data/. Gapminder is a Swedish company that created this data
+set to fight the misconceptions about global development. They are known as a "fact tank" rather than a "think tank" as they have
+all facts from countries around the world for the past several centuries. An observation in this data set would be considered as
+a country, and with the data we're looking at it would be the life expectancy and individual or government spending in each of
+these countries. Using our data could have some Value Tensions as information about certain countries around the world can be
+brought up and controversy can start to form on how government spending is affecting the lives of their citizens. We can show
+the correlation of life expectancy and government/individual spending using the data gathered from Gapminder. Crossing the
+National Boundaries can be beneficial in some ways as countries can find ways to improve, but harmful at the same time because in
+some countries around the world the government wants total control over the population and how to maintain it for their country.
 
 
 ### 4.0 Information Visualizations  
@@ -41,6 +63,7 @@ continuous variables.
 [1] By Yuasan - Own work, CC0,
 https://commons.wikimedia.org/w/index.php?curid=32030396  
 [2] World Bank, Health Expenditure and Financing - OECDstat 2017  
+[3] Gapminder, https://www.gapminder.org/data/
 =======
 
 ### Appendix 1: Data Dictionary
@@ -56,9 +79,10 @@ https://commons.wikimedia.org/w/index.php?curid=32030396
 | Private Share | The mean percent of healthcare costs covered by private parties from 1995-2010, grouped by country | Derived | Continuous
 
 
-
 ### Appendix 2: Reflections
 
 
 ### Appendix 3: Envisioning Cards
+We were able to introduce our topic and relate to the Indirect Stakeholders and Non-targeted Use cards to display the affects of
+the data we were looking at and how it can have a worldwide impact. In our data set explanation, we referenced the Value Tension and Crossing National Boundaries lines to explain how the correlation between our two observations can help all around the world and give new information about how successful different governments have been in the past.
 >>>>>>> 738843f9c5f96c62ceb9d8fefd783c0f45dbc818
