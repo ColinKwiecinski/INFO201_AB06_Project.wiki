@@ -45,6 +45,12 @@ National Boundaries can be beneficial in some ways as countries can find ways to
 some countries around the world the government wants total control over the population and how to maintain it for their country.
 
 
+When wrangling and cleaning up the data we chose to take an approach that aggregates
+the data when possible. The idea is to think of each country as a key and the various attributes
+about it as the values. Since each dataset spans a 15 year period, we averaged out                                   the values across that period for each country to get a more accurate and representative
+perspective of the data. When taking these averages, missing values are removed, so that                             there is no accidental skewing of the data. Since our research question is mainly looking                            at what may have an effect on life expectancy, the data wrangling includes many                                      functions to join data by country and create plots with life expectancy as the                                       dependent variable. From the Data Dictionary, the Avg life expectancy variable                                       is the primary focus, and is compared with all other subsequent variables.     
+
+
 ### 4.0 Information Visualizations  
 With each visualization we wanted to make the emphasis on examining how life
 expectancy is dependent on certain variables. This is why life expectancy is
@@ -54,8 +60,15 @@ We also used ggplot2's smooth curve function to
 make the distinction more clear to the viewer, especially since we have 2
 continuous variables.
 
+We also added a table containing all aggregated data, grouped by country. The user
+can search for any value or country they want in the data, and change the ordering of the rows.
+This allows the user to access and explore all the specific values included in the data.  
+
 ### 5.0 Technical description of Shiny application
 
+In this shiny application, we split it into ui and server file. Data is read as csv files
+and then wrangled using our analysis.R file. We used libraries like dplyr, tidyr, ggplot2, and shiny to 
+build the application, plots, and data wrangling. The project is structured so that analysis code, data sources, and other various files are all in their respective directories. The ui and server files are in the root of the repo. We will try to determine if the correlation with our independent variables and life expectancy is statistically significant for this project. 
 
 ### 6.0 Conclusion
 1. This project is able to take in 2 values that are very crucial in the field of healthcare, which are its cost and how effective the healthcare system which is show through life expectancy. This project is also did a good job at looking at private spending versus government spending and included data set throughout the world, not just the U.S. Its comprehensiveness is definitely one of the project's strength. However, the project still have weaknesses, the most important is that the dataset can only give us a correlation between spending and life expectancy rather than finding a cause-and-effect relationship between these two values.
@@ -79,12 +92,15 @@ Appendix
 | Government Share | The mean amount in USD paid by the government for healthcare from 1995-2010, grouped by country | Derived | Continuous |
 | Individual Spending | The mean amount in USD paid by individuals for healthcare from 1995-2010, grouped by country | Derived | Continuous |
 | Gov Spending Ratio | The mean ratio of government healthcare spending to total spending from 1995-2010, grouped by country | Derived | Continuous
-| Gov Share | The mean percent of healthcare costs covered by the government from 1995-2010, grouped by country | Derived | Continuous
 | Private Share | The mean percent of healthcare costs covered by private parties from 1995-2010, grouped by country | Derived | Continuous
 
 
 ### Appendix 2: Reflections
-Shivaum: This project has been very beneficial to me and allowed me to learn a lot about translating a simple data set into a unique and fun Shiny app on the web. I also have been opened to this problem with life expectancy and government spending and it is helping me learn a lot about different countries around the world. Doing the simple assignments every week is a great way of building fundamentals and understanding R, but after doing an actual project it really helps to understand all aspects of the language and learning more about the use of R. When creating an application, a completely new perspective has to come to be able to complete such an abstract project and I am glad we were able to do this and given this opportunity to work on a such a cool project for class. I hope I am able to develop similar skills in future informatics classes and continue to develop as a coder and innovator. Khoi: The project so far have given me a lot of insights into the field of healthcare regarding how effective it is while comparing to the healthcare cost. Healthcare and its cost has been a hot topic in the country for the last few years with many contradicting opinions. This project has the potential of giving valuable information to guide that discussion. On the other hand, this project has allowed me to work on my coding skill more through R and being better at handling large data set to draw insightful conclusion.
+Shivaum: This project has been very beneficial to me and allowed me to learn a lot about translating a simple data set into a unique and fun Shiny app on the web. I also have been opened to this problem with life expectancy and government spending and it is helping me learn a lot about different countries around the world. Doing the simple assignments every week is a great way of building fundamentals and understanding R, but after doing an actual project it really helps to understand all aspects of the language and learning more about the use of R. When creating an application, a completely new perspective has to come to be able to complete such an abstract project and I am glad we were able to do this and given this opportunity to work on a such a cool project for class. I hope I am able to develop similar skills in future informatics classes and continue to develop as a coder and innovator.  
+
+Khoi: The project so far have given me a lot of insights into the field of healthcare regarding how effective it is while comparing to the healthcare cost. Healthcare and its cost has been a hot topic in the country for the last few years with many contradicting opinions. This project has the potential of giving valuable information to guide that discussion. On the other hand, this project has allowed me to work on my coding skill more through R and being better at handling large data set to draw insightful conclusion.  
+
+Colin: This project for me has been a great learning experience and I have gotten to explore advanced visualizations and data wrangling with a good degree of freedom in what I try. I hope that the results of this analysis can be useful to others looking at this subject, and that the visualizations provide good insights into the inequalities people face in this world in trying to get effective healthcare. Additionally, this project is a good learning experience for using git and working in a team. I've been able to learn through experience (and messing up a lot) how to fix and manage git repositories, and how to effectively leverage the branching and merging functions of git. 
 
 ### Appendix 3: Envisioning Cards
 We were able to introduce our topic and relate to the Indirect Stakeholders and Non-targeted Use cards to display the affects of
