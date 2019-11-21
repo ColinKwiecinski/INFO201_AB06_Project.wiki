@@ -8,7 +8,7 @@ Info-201: Technical Foundations of Informatics
 #### Khoi Khong, Colin Kwiecinski, Shivaum Kumar  
 
 INFO-201: Technical Foundations of Informatics  
-The Information School  
+The Information School
 University of Washington  
 Autumn 2019
 
