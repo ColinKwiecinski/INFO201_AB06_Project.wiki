@@ -80,7 +80,7 @@ https://commons.wikimedia.org/w/index.php?curid=32030396
 
 
 ### Appendix 2: Reflections
-
+Shivaum: This project has been very beneficial to me and allowed me to learn a lot about translating a simple data set into a unique and fun Shiny app on the web. I also have been opened to this problem with life expectancy and government spending and it is helping me learn a lot about different countries around the world. Doing the simple assignments every week is a great way of building fundamentals and understanding R, but after doing an actual project it really helps to understand all aspects of the language and learning more about the use of R. When creating an application, a completely new perspective has to come to be able to complete such an abstract project and I am glad we were able to do this and given this opportunity to work on a such a cool project for class. I hope I am able to develop similar skills in future informatics classes and continue to develop as a coder and innovator. 
 
 ### Appendix 3: Envisioning Cards
 We were able to introduce our topic and relate to the Indirect Stakeholders and Non-targeted Use cards to display the affects of
