@@ -64,6 +64,11 @@ We also added a table containing all aggregated data, grouped by country. The us
 can search for any value or country they want in the data, and change the ordering of the rows.
 This allows the user to access and explore all the specific values included in the data.  
 
+Our third visualization is a stacked barplot that allows the user to see the
+differences in spending between any nations they select. This helps to show
+how severely healthcare may be in some countries, or if citizens in a certain
+country are paying way more for their healthcare than other countries. 
+
 ### 5.0 Technical description of Shiny application
 
 In this shiny application, we split it into ui and server file. Data is read as csv files
@@ -93,7 +98,7 @@ Appendix
 | Individual Spending | The mean amount in USD paid by individuals for healthcare from 1995-2010, grouped by country | Derived | Continuous |
 | Gov Spending Ratio | The mean ratio of government healthcare spending to total spending from 1995-2010, grouped by country | Derived | Continuous
 | Private Share | The mean percent of healthcare costs covered by private parties from 1995-2010, grouped by country | Derived | Continuous
-
+| Has UHC | Denotes if a country has universal healthcare legislation or not | Observed | Ordinal  
 
 ### Appendix 2: Reflections
 Shivaum: This project has been very beneficial to me and allowed me to learn a lot about translating a simple data set into a unique and fun Shiny app on the web. I also have been opened to this problem with life expectancy and government spending and it is helping me learn a lot about different countries around the world. Doing the simple assignments every week is a great way of building fundamentals and understanding R, but after doing an actual project it really helps to understand all aspects of the language and learning more about the use of R. When creating an application, a completely new perspective has to come to be able to complete such an abstract project and I am glad we were able to do this and given this opportunity to work on a such a cool project for class. I hope I am able to develop similar skills in future informatics classes and continue to develop as a coder and innovator.  
